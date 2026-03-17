@@ -1,0 +1,613 @@
+/******* Reset *******/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  background-color: #fff9ed;
+  background-image: url(logobagrundsbillede/blomst.webp);
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: 50%;
+  z-index: -1;
+}
+
+body p {
+  font-family: "Jacques Francois";
+}
+
+/*********************** Fonte *************************/
+
+.notable-regular {
+  font-family: "Notable", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.jacques-francois-regular {
+  font-family: "Jacques Francois", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cutive-mono-regular {
+  font-family: "Cutive Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gotu-regular {
+  font-family: "Gotu", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/************************* Menu ************************/
+
+header {
+  position: sticky; /* gør at menuen sidder fast i toppen */
+  top: 0;
+  display: flex;
+  justify-content: space-between; /*gør at elementerne er ligelidt fordelt*/
+  align-items: center;
+  padding: 20px;
+  background-color: #fff9ed;
+  border-bottom: 1px solid #333333;
+}
+
+.menu a {
+  text-decoration: none;
+  list-style: none;
+  font-family: "Cutive Mono";
+  color: #8c1b11;
+  font-weight: 900;
+  line-height: 180%;
+}
+
+/* størelsen på logoet */
+.logo img {
+  width: 90px;
+  height: 50px;
+}
+
+.ikoner img {
+  width: 30px;
+  gap: 10px;
+}
+
+/* gør at menuen har luft på højre side */
+.menu li {
+  margin-right: 20px;
+}
+
+/* den farve der kommer frem når man hover i menuen */
+.menu a:hover {
+  color: #75899f;
+}
+
+/* størrelsen på burgermenuen */
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer; /*gør at musen ændrer sig når man kører over burgermenuen */
+}
+
+/* har fat i de sorte streger i burgermenuen, som er inline elementer der har fået en baggrundsfarve */
+/* transition er det der gør at de folder sig ud når man trykker på den */
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+
+/* SPØRGSMÅL ??????? */
+.burger {
+  display: none;
+}
+
+/* gør at man ikke kan se menupunkterne, men derimod kun burgerstregerne */
+.menu {
+  display: none;
+}
+
+/* opfører sig som et blockelement */
+.burger {
+  display: block;
+  background-color: transparent;
+  border: 0;
+}
+
+/* de sorte linjer i burgermenuen */
+.burger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+  transition: 0.2s linear;
+}
+
+.burger.active .line:nth-child(2) {
+  opacity: 0;
+  transition: 0.15s linear;
+}
+
+.burger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+  transition: 0.2s linear;
+}
+
+/* z-index: 1 gør at den ligger sig forrest (i dybden), position: absolute gør at indholdet på siden ikke rykker sig når menuen popper ud */
+nav.active .menu {
+  display: block;
+  background-color: #fff9ed;
+  position: absolute;
+  top: 94px;
+  left: 0;
+  width: 80%;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+/* mellemrum mellem de sorte streger (inline elememterne) */
+nav.active .menu li {
+  margin: 10px 20px;
+}
+
+nav.active .menu a {
+  font-size: 24px;
+}
+
+/**************************** Forside ***************************/
+
+.irissweater {
+  margin-top: 0;
+}
+
+/* luft omkring forsidebilledet */
+
+.grid_2row {
+  margin-inline: 1rem;
+}
+
+.hero_link {
+  text-decoration: none;
+}
+
+.forside_galleri_link {
+  text-decoration: none;
+}
+
+.gforside {
+  color: black;
+}
+
+.postkort_link {
+  text-decoration: none;
+}
+
+.agnes {
+  color: black;
+}
+
+.p_under_agnes {
+  color: black;
+}
+
+.postkortdiv {
+  padding-bottom: 50px;
+}
+
+/* hover funktioner  */
+
+/* .fade-hover {
+  opacity: 0.9;
+  transition: 0.3s;
+} */
+
+.grid_2row:hover {
+  box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.239);
+}
+
+.bjergdiv:hover {
+  background-color: rgb(176, 183, 119, 0.6);
+  border-radius: 10px;
+}
+
+.postkortdiv:hover {
+  background-color: rgba(176, 183, 119, 0.6);
+  border-radius: 10px;
+}
+
+.galleri_forside_div:hover {
+  box-shadow: 10px 10px 10px 10px rgba(0, 0, 0, 0.239);
+  background-color: #fceac462;
+}
+
+/* ændre font på h1´er */
+.grid_2row h1 {
+  font-family: "Notable";
+  font-size: 20px;
+  letter-spacing: 10px;
+  text-shadow: 5px 8px 20px #fff9ed;
+  color: #8c1b11;
+  background-color: rgb(255, 249, 237, 0.5);
+  padding: 0px;
+  padding-inline: 10px;
+  border-radius: 10px;
+}
+
+.grid_2col {
+  margin: 2rem;
+}
+
+/* gør billederne under forsidebilledet mindre */
+.grid_2col img {
+  width: 600px;
+}
+
+/* luft om h3´erne og ændre font */
+.grid_2col h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+  font-family: "Notable";
+  letter-spacing: 10px;
+  color: #8c1b11;
+}
+
+.voresnyeste {
+  padding-top: 4rem;
+}
+
+/* tekst ovenpå postkort */
+.grid_2col p {
+  padding-top: 10px;
+  line-height: 130%;
+}
+
+.postkort p {
+  font-family: "Jacques Francois";
+  line-height: 150%;
+  margin-left: 10px;
+}
+
+.agnes {
+  padding-top: 30px;
+  margin-left: 10px;
+  font-family: "Gotu";
+  font-weight: bolder;
+  font-size: large;
+}
+
+/* kort med bjergene, linje over og under */
+
+.bjergdiv {
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 3rem;
+}
+
+.bjergdiv h3 {
+  margin-top: 4rem;
+}
+
+/* galleriet på forsiden */
+.inspiration {
+  margin-top: 4rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* ændre font på h2´er */
+.inspiration h2 {
+  font-family: "Notable";
+  letter-spacing: 10px;
+  color: #8c1b11;
+  padding-bottom: 15px;
+}
+
+.inspiration h3 {
+  font-family: "Gotu";
+  color: #8c1b11;
+}
+
+/* retter billederne til */
+.grid_5col img {
+  align-self: stretch;
+  object-fit: cover;
+}
+
+/* luft imellem billederne */
+.grid_5col {
+  gap: 2rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-bottom: 4rem;
+}
+
+/* mellemrum mellem de øverste billede og baggrunden i siderne */
+.gbillede {
+  padding: 10px;
+}
+
+.gforside p {
+  text-align: center;
+}
+
+.pil {
+  align-self: center;
+}
+
+/* kalenderen på forsiden */
+.grid_1-2 {
+  margin-top: 4rem;
+  margin-bottom: 4rem;
+  margin-inline: 7rem;
+}
+
+.grid_3col4row p {
+  font-family: "Notable";
+  letter-spacing: 10px;
+  color: #8c1b11;
+}
+
+/* roterer pilen */
+.kalenderpil {
+  transform: rotate(260deg);
+  width: 50px;
+}
+
+.kalenderbillede {
+  margin-top: 2rem;
+}
+
+/***************************** Footer ***************************/
+
+.tekstfooter {
+  font-family: "Cutive Mono";
+}
+
+.grid_3col {
+  margin-bottom: 2rem;
+}
+
+.email {
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+
+.ikonfooter {
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+  display: flex;
+  justify-content: end; /*sætter ikonerne helt ud til højre*/
+}
+
+.grid_3col {
+  padding-inline: 2rem;
+  margin-top: 4rem;
+}
+
+/**************************** Galleri *****************************/
+
+.titelgalleri h1 {
+  font-family: "Notable";
+  letter-spacing: 10px;
+  color: #8c1b11;
+}
+
+.main_galleri p {
+  font-family: "Jacques Francois";
+}
+
+.tesktgalleri {
+  margin-bottom: 2rem;
+}
+
+/* retter billederne til */
+.grid_1-1_galleri img {
+  align-self: stretch;
+  object-fit: cover;
+}
+
+/* luft imellem billederne */
+.grid_1-1_galleri {
+  gap: 2rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+/* styler min knap, så den ligner en knap */
+.knapgalleri {
+  outline: 1px solid black;
+  box-shadow: 8px 7px 7px #75899f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+  border-radius: 5%;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  background-color: #dba7a7;
+  text-decoration: none;
+  color: #8c1b11;
+  text-shadow: 1px 1px rgba(0, 0, 0, 0.264);
+}
+
+/* redigerer min tekst over billederne */
+.titelgalleri {
+  margin-inline: 2rem;
+}
+
+.titelgalleri h1 {
+  margin-bottom: 2rem;
+  margin-top: 2rem;
+}
+
+.titelgalleri h3 {
+  margin-bottom: 1rem;
+}
+
+.vilduvære {
+  margin-top: 4rem;
+}
+
+/* mellemrum mellem de øverste billede og baggrunden i siderne */
+.galleriimg {
+  padding: 10px;
+}
+
+.gimg p {
+  text-align: center;
+}
+
+/*************************************** Strikkeopskrifter **********************************/
+
+.titelstrik {
+  padding-top: 2rem;
+  margin-inline: 2rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  font-family: "Notable";
+  font-size: medium;
+  letter-spacing: 10px;
+  color: #8c1b11;
+}
+
+.opskriftb h3 {
+  background-color: rgb(117, 137, 159, 0.62);
+  text-align: center;
+  padding-bottom: 2rem;
+}
+
+.grid_2col_strik h2 {
+  padding-top: 10px;
+  margin-inline: 2rem;
+  font-family: "Gotu";
+  font-size: xx-large;
+  letter-spacing: 10px;
+  color: #8c1b11;
+}
+
+.grid_2col_strik p {
+  margin-bottom: 4rem;
+  margin-inline: 2rem;
+  padding-bottom: 2rem;
+  font-family: "Jacques Francois";
+  line-height: 180%;
+}
+
+.grid_2col_strik img {
+  align-self: stretch;
+  object-fit: cover;
+  padding-inline: 20px;
+  padding-top: 20px;
+}
+
+.grid_2col_strik {
+  background-color: #b0b777;
+  margin-inline: 0rem;
+  margin-bottom: 2rem;
+}
+
+.grid_3 {
+  margin-bottom: 4rem;
+}
+
+.opskriftb {
+  font-family: "Gotu";
+  color: #8c1b11;
+  text-align: center;
+}
+
+.irismobil {
+  align-self: center;
+}
+
+/* beder landscape versionen af billedet om at være usynligt, og mobil versionen af billedet om at være synligt */
+.irislandscape {
+  display: none;
+}
+
+.irismobil {
+  display: block;
+}
+
+@media (min-width: 800px) {
+  /******************************** Forside ***************************/
+  .bjergdiv {
+    border: none;
+  }
+
+  .grid_2row h1 {
+    font-size: 40px;
+    word-spacing: 140px;
+  }
+
+  .grid_2col {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    padding-bottom: 20px;
+    margin-bottom: 4rem;
+  }
+
+  .postkortimg {
+    display: flex;
+    align-items: center;
+  }
+
+  .postkort p {
+    margin-top: -3rem;
+    padding-top: 0rem;
+    line-height: 195%;
+    text-align: left;
+  }
+
+  .agnes {
+    padding-top: 0;
+  }
+
+  .postkort {
+    margin-top: 4rem;
+  }
+
+  /*************************************** Strikkeopskrifter *********************************/
+
+  /* beder mobil versionen af billedet om at være usynligt, og landscape versionen af billedet om at være synligt */
+
+  .irismobil {
+    display: none;
+  }
+
+  .irislandscape {
+    display: block;
+  }
+
+  .irislandscape {
+    display: flex;
+    place-self: center;
+  }
+
+  .titelstrik {
+    font-size: xx-large;
+  }
+
+  .grid_2col_strik img {
+    padding-bottom: 20px;
+    width: 800px;
+  }
+
+  .grid_2col_strik h2 {
+    padding-top: 20px;
+    padding-bottom: 50px;
+  }
+}
